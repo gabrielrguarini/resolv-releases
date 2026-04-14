@@ -6,8 +6,6 @@ Este repositório não contém código-fonte — ele é utilizado exclusivamente
 
 ## 📦 Sobre
 
-O resolv é um programa desenvolvido para [descreva aqui brevemente o propósito do software].
-
 Este repositório serve como ponto central para download das versões estáveis e outras builds.
 
 ## 🚀 Downloads
